@@ -43,6 +43,25 @@
   
     simple web server example based on actix-web
   
+# flask_api
+  
+  lightweight Flask API used to explore player/session style workflows.
+  
+  Quick start:
+  
+      python -m venv .venv
+      source .venv/bin/activate
+      pip install -r flask_api/requirements.txt
+      flask --app flask_api.app --debug run
+  
+  Key endpoints:
+  
+      GET  /health
+      GET  /players?region=NA&is_active=true
+      POST /players        (JSON body with name, level, profession)
+      PATCH/DELETE /players/<player_id>
+      GET  /stats/summary
+
   # plat_server
   
     simple server example
